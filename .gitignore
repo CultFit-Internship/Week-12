@@ -1,0 +1,17 @@
+# Python / Flask ignores
+__pycache__/
+*.pyc
+instance/
+*.db
+backend/.env
+
+# Node / Expo ignores
+node_modules/
+.expo/
+frontend/.env
+dist/
+web-build/
+
+# OS/System files
+.DS_Store
+Thumbs.db
